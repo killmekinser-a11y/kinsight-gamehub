@@ -221,3 +221,28 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# GameHub private runtime data (keep outside repository where possible)
+/library/
+/game-installers/
+/private/
+/local-data/
+/demo-output/
+*.db
+*.sqlite
+*.sqlite3
+*.sqlite3-*
+*.db-wal
+*.db-shm
+.env.*
+!.env.example
+config.local.*
+*.pem
+*.key
+*.pfx
+*.zip
+*.7z
+*.rar
+*.iso
+*.exe
+*.msi
